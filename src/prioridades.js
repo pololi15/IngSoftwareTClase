@@ -1,17 +1,17 @@
 
-function setCantidad(cantidad) {
+export function setCantidad(cantidad) {
   return cantidad;
 }
 
-function setPrecio(precio) {
+export function setPrecio(precio) {
   return precio;
 }
 
-function calcularPrecioNeto(cantidad, precio) {
+export function calcularPrecioNeto(cantidad, precio) {
   return cantidad * precio;
 }
 
-function seleccionarEstado(estado) {
+export function seleccionarEstado(estado) {
   return estado;
 }
 /*

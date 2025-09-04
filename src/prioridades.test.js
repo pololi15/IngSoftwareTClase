@@ -5,6 +5,6 @@ describe('prioridades', () => {
     expect(prioridades(3, ['Tarea 1', 'Tarea 2', 'Tarea 3'])).toEqual(['Tarea 1', 'Tarea 2', 'Tarea 3']);
   });
 
-
+    
 
 });

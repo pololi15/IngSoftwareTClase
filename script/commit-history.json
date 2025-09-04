@@ -1,16 +1,35 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "8294853da9ef2b5b1de76083479bb6d78e6d6348",
     "author": "Ostin",
     "commit": {
       "date": "2025-09-04T13:37:06.000Z",
       "message": "agregamos funciones para ingresar y devolver cantidad de items y precio item y precio neto",
-      "url": "https://github.com/pololi15/IngSoftwareTClase/commit/HEAD"
+      "url": "https://github.com/pololi15/IngSoftwareTClase/commit/8294853da9ef2b5b1de76083479bb6d78e6d6348"
     },
     "stats": {
       "total": 39,
       "additions": 36,
       "deletions": 3,
+      "date": "2025-09-04"
+    },
+    "coverage": 20,
+    "test_count": 2,
+    "failed_tests": 1,
+    "conclusion": "failure"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Ostin",
+    "commit": {
+      "date": "2025-09-04T14:06:45.000Z",
+      "message": "Varias funcionalidades",
+      "url": "https://github.com/pololi15/IngSoftwareTClase/commit/HEAD"
+    },
+    "stats": {
+      "total": 39,
+      "additions": 27,
+      "deletions": 12,
       "date": "2025-09-04"
     },
     "coverage": 20,
